@@ -1,0 +1,33 @@
+.organizing-hero {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  background: radial-gradient(ellipse at right, #182b43, transparent 68%);
+}
+
+.organizing-hero h1 { font-size: clamp(2.75rem, 6.1vw, 5.95rem); }
+.organizing-hero h1 em { display: block; }
+.membership { margin: 1.4rem 0 0; max-width: 31rem; font-size: .8rem; }
+
+.service-note {
+  padding: clamp(1.4rem, 4.2vw, 3.2rem);
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--line);
+  outline-offset: -7px;
+  background: linear-gradient(145deg, #1b2d44, var(--navy) 85%);
+}
+
+.service-note h2 { font-size: clamp(2.25rem, 4.1vw, 3.7rem); }
+.note-steps { margin: 1.55rem 0 0; padding: 0; list-style: none; }
+.note-steps li {
+  display: grid;
+  grid-template-columns: 1.4rem 1fr;
+  gap: .65rem;
+  padding: .7rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--cream);
+  font-size: .84rem;
+}
+.note-steps span { color: var(--gold); font-size: .72rem; padding-top: .1rem; }
+
+@media (max-width: 700px) {
+  .organizing-hero { grid-template-columns: 1fr; }
+}
